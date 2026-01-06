@@ -1,0 +1,5 @@
+train: /content/drive/MyDrive/woodchip_project/dataset/images/train
+val: /content/drive/MyDrive/woodchip_project/dataset/images/val
+
+nc: 1
+names: ['woodchip']
